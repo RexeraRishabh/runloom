@@ -9,7 +9,7 @@
   },
   "docs/json-contract.md": {
     "destination": "content/imported/json-contract.md",
-    "sha256": "d5f1f66d7251ec8fbc889d51a59ec0f112c89e9283fd2f7ef85200269c4e1175"
+    "sha256": "478797fa871ffeaa9caca49d64762728e9464abd8a8a25d4a34e3cb472d5d688"
   },
   "docs/versioning.md": {
     "destination": "content/imported/versioning.md",
@@ -117,7 +117,7 @@
   },
   "docs/file-operations.md": {
     "destination": "content/sources/docs/file-operations.md",
-    "sha256": "01fd09cd0e3cf8fa19e85617d5be58d62d8c32e767894d50e0b126715e2a5e0c"
+    "sha256": "58ea3f20c988cd68d45bbb4ed0e00fe25f58e17a117b6cabb3f1c5837e66f74c"
   },
   "examples/README.md": {
     "destination": "content/sources/examples/README.md",
@@ -157,7 +157,7 @@
   },
   "spec/workflow.schema.json": {
     "destination": "content/contracts/workflow.schema.json",
-    "sha256": "034be9dae18b68fa9f19f82b27d7f6087e3c1a9242357c25d8f3ba97ccde9806"
+    "sha256": "75199d2077ddac459f5cbaccdc277b5d0cdeca0197e7c94fbc0b7580faa6c937"
   },
   "examples/database-query.json": {
     "destination": "content/sources/examples/database-query.json",
@@ -197,7 +197,7 @@
   },
   "server/workflows/internal/api/studio.openapi.json": {
     "destination": "content/contracts/studio.json",
-    "sha256": "c1c4e69234a7a748697d9749ede82d951321eb2748aeb69dda51521d427c5920"
+    "sha256": "6fd539bef2ae7c525d54be91ead98457e0c3df7d4a8e40b06130b4e540822c40"
   },
   "server/workflows/internal/api/consumer.openapi.json": {
     "destination": "content/contracts/consumer.json",
