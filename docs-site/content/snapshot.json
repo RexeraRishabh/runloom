@@ -29,7 +29,7 @@
   },
   "docs/storage-credentials.md": {
     "destination": "content/imported/storage-credentials.md",
-    "sha256": "8116a5c656647d96acdb8e352978e68c4ed04583e49bf95a0682e84efbecc64f"
+    "sha256": "edf1d70eedd8838e5afab813aaa74f27bfa74180fa907058d527d71e5a0e7d37"
   },
   "docs/api-nodes-and-secrets.md": {
     "destination": "content/imported/api-nodes-and-secrets.md",
