@@ -9,7 +9,7 @@
   },
   "docs/json-contract.md": {
     "destination": "content/imported/json-contract.md",
-    "sha256": "7de686885a2982c931655e0156bde6100aa0065ef7efa5669ec875c0981c9805"
+    "sha256": "d5f1f66d7251ec8fbc889d51a59ec0f112c89e9283fd2f7ef85200269c4e1175"
   },
   "docs/versioning.md": {
     "destination": "content/imported/versioning.md",
@@ -115,6 +115,10 @@
     "destination": "content/sources/examples/data-building.json",
     "sha256": "ada778c449013fd6bd8bf54e3c9a701fbe5624eb1c6e955ce3f5d93df41ee142"
   },
+  "docs/file-operations.md": {
+    "destination": "content/sources/docs/file-operations.md",
+    "sha256": "01fd09cd0e3cf8fa19e85617d5be58d62d8c32e767894d50e0b126715e2a5e0c"
+  },
   "examples/README.md": {
     "destination": "content/sources/examples/README.md",
     "sha256": "9fe3014978a521aec5b9c7d2a0c877b8892f031469960a3b13c75f344d25feab"
@@ -153,7 +157,7 @@
   },
   "spec/workflow.schema.json": {
     "destination": "content/contracts/workflow.schema.json",
-    "sha256": "5b4a77509587a3f8c065322cbb048d4e7915709c070012864ab983a1c97eaaf5"
+    "sha256": "034be9dae18b68fa9f19f82b27d7f6087e3c1a9242357c25d8f3ba97ccde9806"
   },
   "examples/database-query.json": {
     "destination": "content/sources/examples/database-query.json",
@@ -165,7 +169,7 @@
   },
   "charts/runloom/README.md": {
     "destination": "content/sources/charts/runloom/README.md",
-    "sha256": "afa443ec809dba7ffc81aa22ce24e6c23f8801eb8a6d5cf9b953386dad3bd0dd"
+    "sha256": "5a30e045f926368960d7183da8ee23724c4d9b226f3656d0b5642382f7979b4f"
   },
   "studio/README.md": {
     "destination": "content/sources/studio/README.md",
@@ -193,7 +197,7 @@
   },
   "server/workflows/internal/api/studio.openapi.json": {
     "destination": "content/contracts/studio.json",
-    "sha256": "66272c723de9035fd1b8ea1b88b0df102a240c9c4da1cc16dc9efec76e37f154"
+    "sha256": "c1c4e69234a7a748697d9749ede82d951321eb2748aeb69dda51521d427c5920"
   },
   "server/workflows/internal/api/consumer.openapi.json": {
     "destination": "content/contracts/consumer.json",
@@ -213,7 +217,7 @@
   },
   "server/workflows/internal/api/gateway.go": {
     "destination": "content/sources/server/workflows/internal/api/gateway.go",
-    "sha256": "9b9bfc89ee52a8337df836d64c7586562d05cb6cdf5b9d50baabbcbd9f7db3a6"
+    "sha256": "a94455c5af5e067fac4477d9632fa4520d88718643395995e081dd0f79119aff"
   },
   "server/auth/internal/api/service_accounts.go": {
     "destination": "content/sources/server/auth/internal/api/service_accounts.go",
@@ -225,7 +229,7 @@
   },
   "server/workflows/internal/api/server.go": {
     "destination": "content/sources/server/workflows/internal/api/server.go",
-    "sha256": "4206829bfeb5c418f5ff0fdcf1cd42df2edf9b77fab96ba1c63039dd394d26be"
+    "sha256": "1f4bbd19e189d40f234f6776abd24f12b8f9ce79c5c69c689eb47777189ac687"
   },
   "server/workflows/internal/api/gateway_test.go": {
     "destination": "content/sources/server/workflows/internal/api/gateway_test.go",
