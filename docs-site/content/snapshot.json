@@ -9,7 +9,7 @@
   },
   "docs/json-contract.md": {
     "destination": "content/imported/json-contract.md",
-    "sha256": "2907eb7797053a4795a59d7003dd039976129935124edfc12dc56de6aec657dd"
+    "sha256": "0a6e551a4a780df8a11b96587fa2a8949a4561f25f4fcc42a74b9179a734dc07"
   },
   "docs/versioning.md": {
     "destination": "content/imported/versioning.md",
@@ -25,7 +25,7 @@
   },
   "docs/database-connections.md": {
     "destination": "content/imported/database-connections.md",
-    "sha256": "a4aa574f4bb751baea8ac9135b00eb40c6190ae14479e657f79c59ee1bfde349"
+    "sha256": "64abffa923bb4977b7ba7da5f15c7c80e1c9df436ac246147db74e59b31e7ea5"
   },
   "docs/api-nodes-and-secrets.md": {
     "destination": "content/imported/api-nodes-and-secrets.md",
@@ -117,7 +117,7 @@
   },
   "docs/file-operations.md": {
     "destination": "content/sources/docs/file-operations.md",
-    "sha256": "58ea3f20c988cd68d45bbb4ed0e00fe25f58e17a117b6cabb3f1c5837e66f74c"
+    "sha256": "bec2efb99ddf7908314c4009e3bc4249d263a21eaa31687b16c5b3e52c2cd7b3"
   },
   "examples/README.md": {
     "destination": "content/sources/examples/README.md",
@@ -197,7 +197,7 @@
   },
   "server/workflows/internal/api/studio.openapi.json": {
     "destination": "content/contracts/studio.json",
-    "sha256": "165041a65fa1de5377c4ae754e00a096212eb0dd5f1f066c38b2e0a970e59156"
+    "sha256": "eb8f264863aafa20159dc6cdf8d5c6ec0aa3124236c1bdf2deac705c9ab5d80a"
   },
   "server/workflows/internal/api/consumer.openapi.json": {
     "destination": "content/contracts/consumer.json",
